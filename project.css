@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+    color: #222;
+    padding: 40px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin: 40px 0 25px;
+    color: #1e293b;
+}
+
+hr {
+    margin: 50px auto;
+    max-width: 900px;
+    border: none;
+    border-top: 1px solid #cbd5e1;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.project-card {
+    background: #ffffff;
+    padding: 25px 20px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+.tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.tag.js {
+    background: #fde047;
+    color: #000;
+}
+
+.tag.html {
+    background: #38bdf8;
+    color: #fff;
+}
+
+.project-card h3 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #2563eb;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #1e40af;
+}
